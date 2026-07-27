@@ -3,6 +3,8 @@ import express, {Request, Response} from 'express';
 const app = express();
 const PORT = 3000;
 
+app.set('trust proxy', 1);
+
 app.get('/app', (req: Request, res: Response) => {
     res.type('html').send(`
         <!DOCTYPE html>
